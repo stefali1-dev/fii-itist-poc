@@ -1,4 +1,5 @@
 # Conference Participant Registration & Display System
+<!-- hello world -->
 
 A serverless web application built for a live conference ([Fii IT-ist](https://fii-itist.asii.ro/)), enabling real-time participant registration with an engaging visual display. The system collects participant information through a web form and displays registered names on a dynamic "wall of fame" that updates in real-time during the event.
 
