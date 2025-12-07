@@ -42,15 +42,3 @@ sam build --use-container
 # Deploy with guided configuration
 sam deploy --guided
 ```
-
-### Local Development
-
-Run the API locally for testing:
-
-```bash
-# Start local API server
-sam local start-api
-
-# Access endpoints
-curl http://localhost:3000/
-```
