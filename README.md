@@ -5,7 +5,7 @@ A serverless web application built for a live conference ([Fii IT-ist](https://f
 ## Key Features
 
 - **User Registration Form**: Clean, mobile-responsive interface for attendees to submit their names
-- **Dynamic Results Display**: Kahoot-style animated wall of fame with real-time updates
+- **Dynamic Results Display**: Kahoot!-style animated wall of fame with real-time updates
 - **Real-time Polling**: Results page auto-refreshes every 5 seconds to show new participants
 - **Data Collection**: Captures participant name, phone model (via User-Agent parsing), and IP address
 - **Serverless Architecture**: Fully scalable AWS infrastructure with zero server management
